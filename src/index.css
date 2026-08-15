@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Custom Glowing Effects */
+.glow-orb {
+  box-shadow: 0 0 60px 20px rgba(59, 130, 246, 0.4), inset 0 0 30px 10px rgba(59, 130, 246, 0.6);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
